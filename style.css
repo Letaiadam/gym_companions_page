@@ -1,0 +1,15 @@
+
+:root { color-scheme: light dark; font: 17px/1.65 system-ui, sans-serif }
+body { margin: 0 auto; padding: 1.5rem; max-width: 46rem; overflow-wrap: anywhere }
+header { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: baseline;
+         border-bottom: 1px solid; padding-bottom: .75rem }
+header > a:first-child { font-weight: 750 }
+h1, h2, h3 { line-height: 1.2 }
+main { margin-block: 2rem 4rem }
+time { font-size: .9rem }
+a { text-underline-offset: .2em }
+:focus-visible { outline: 2px solid; outline-offset: 3px }
+article + article { border-top: 1px solid; margin-top: 2rem }
+table { display: block; overflow: auto; border-collapse: collapse }
+td, th { border: 1px solid; padding: .4rem; text-align: left }
+.notes { white-space: pre-wrap }

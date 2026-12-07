@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | GymCompanions</title>
+<link rel="stylesheet" href="../../style.css">
+<header>
+<a href="../../">GymCompanions</a>
+<a href="../../releases/" lang="en">Release notes</a>
+<a lang="en" hreflang="en" href="../../en/privacy/">English</a> <a lang="ro" hreflang="ro" href="../../ro/privacy/">Română</a> <a lang="hu" hreflang="hu" href="../../hu/privacy/">Magyar</a>
+</header>
+<main><p><strong>Draft preview</strong></p><h1>[APP_NAME] Privacy Policy</h1>
+<p><strong>Draft for publication only after operational and legal review.</strong> The
+repository now implements a server-side 18+ check for new account creation.
+This draft still contains placeholders and must be reconciled with deployed
+server versions, vendors, retention settings, and the controller's details.</p>
+<p><strong>Effective date:</strong> [EFFECTIVE_DATE]<br />
+<strong>Controller:</strong> [LEGAL_ENTITY_NAME], [REG_NO_CUI] / [TRADE_REGISTER_NO],
+[REGISTERED_ADDRESS]<br />
+<strong>Contact:</strong> [CONTACT_EMAIL]</p>
+<h2>1. Who we are and who this policy covers</h2>
+<p>[LEGAL_ENTITY_NAME] (the “Controller”, “we”, “us”) operates [APP_NAME], a
+workout logging, planning, and suggestion application. This Policy applies to
+the app, its account and cloud-sync services, and support channels operated by
+us. It explains how we process personal data under Regulation (EU) 2016/679
+(GDPR), Romanian Law no. 190/2018, and other applicable law.</p>
+<h2>2. Age restriction and age verification</h2>
+<p>[APP_NAME] is restricted to people aged <strong>18 or older</strong>. This is our product
+eligibility rule. It is not a statement that Romanian Law no. 190/2018 requires
+every online service to exclude everyone under 18; the Romanian rule
+implementing GDPR Article 8 concerns a child’s consent for information-society
+services and sets the relevant threshold at 16.</p>
+<p>The date-of-birth selector is the final onboarding step before sign-in. For
+new email and Google account creation, the app sends your selected date to the
+server, which checks the 18+ rule. The server does not store the date of birth;
+it stores only an eligible result and check timestamp. The app asks you to
+accept the Terms and acknowledge the Privacy Notice once after sign-in, and
+records the document versions and acceptance timestamps. No
+government identity document is requested. An under-18 or invalid-age
+registration is rejected before account creation, and the DOB is not written
+to the account database. The value is not used for profiling, advertising, or
+workout suggestions. Google sign-in requests DOB for a new account or an
+account without a recorded age check; returning verified users do not resubmit
+it. If the Terms or Privacy Notice version changes, the user must accept the
+new version after sign-in before accessing protected account data.</p>
+<p>For a device-only/offline profile, the app performs the same date check on the
+device and stores only the eligibility result and timestamp locally. Terms and
+Privacy acceptance is recorded separately after local profile creation. This
+check relies on a user-supplied date and confirmation; it is not independent
+identity or document verification.</p>
+<p>You may choose <strong>Continue as guest</strong> before creating or signing in to a cloud
+account. The app creates a random local profile identifier and stores your
+workouts, training settings, age-eligibility result, Terms/Privacy acceptance,
+and health-processing choice in the app's local database. The app does not
+send that guest profile or its workout history to our API, and guest data is
+excluded from cloud sync, Buddy services, signup statistics, and optional
+global suggestion sharing. A guest profile is limited to this device and is
+not backed up to our servers. If you later sign in or create an account, the
+guest data is not automatically attached or uploaded. Continue guest use or
+export/delete the guest data from Settings; deleting the guest profile removes
+its local database records. Removing the app or losing/resetting the device
+may also make local guest data unavailable. The random local identifier is a
+pseudonymous identifier, not proof that the data is anonymous. Device
+operating-system backup settings may apply separately and are outside our
+server sync.</p>
+<p>For the age check, our proposed lawful basis is Article 6(1)(f) GDPR: our
+legitimate interest in enforcing an age-eligibility rule and managing exercise
+safety. We will document necessity and balance this interest against your
+rights before launch. Article 6(1)(c) applies only to processing required by a
+specific legal obligation; we do not claim Romanian Law no. 190/2018 itself
+requires this 18+ product rule. We will retain an age-check/eligibility audit
+event while the account exists; the audit row is deleted with the account.
+Confirm that this period is appropriate and add any legally required retention
+exception before publication.</p>
+<p>After cloud sign-in, choosing Yes moves guest workout history into the displayed account for synchronization. Choosing No keeps it on this device.</p>
+<h2>3. Data we process</h2>
+<p>The following categories are supported by fields, schemas, or services in the
+repository. Actual collection depends on which feature you use and whether you
+sign in or enable sync.</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Examples found in the app/server</th>
+<th>Why used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Account and sign-in</td>
+<td>Email, username/display name, immutable account UUID, password hash, email-verification/reset token hashes and expiry, Google/provider identifier or keyed subject and verified-email status, access/refresh-token hashes or session state</td>
+<td>Registration, sign-in, account recovery, authorization, sync, and abuse prevention</td>
+</tr>
+<tr>
+<td>Age eligibility</td>
+<td>Date of birth is submitted during final onboarding, checked transiently, and not stored; eligibility and check time are stored</td>
+<td>Enforce product eligibility</td>
+</tr>
+<tr>
+<td>Legal acceptance</td>
+<td>Terms version, Privacy Notice version, and acceptance timestamps recorded after cloud sign-in or local guest-profile creation</td>
+<td>Record the user's acceptance and acknowledgment</td>
+</tr>
+<tr>
+<td>Workout and fitness</td>
+<td>Exercise IDs/names, workout/session/plan identifiers and names, dates/times, set number, weight/load, repetitions, completion, RPE/effort, rest/recovery targets, custom exercises, equipment, training profile/preferences, body weight and update time</td>
+<td>Store your workout history, sync it when requested, and calculate suggestions</td>
+</tr>
+<tr>
+<td>Suggestions and learning evidence</td>
+<td>Suggested/actual loads, reps and effort; accepted/edited outcomes; algorithm/version, exercise/load context, eligibility and calibration metadata; pseudonymous exercise keys and coarse outcomes if optional global learning is enabled</td>
+<td>Display individual suggestions, evaluate their outcomes, and, with separate optional consent, improve population models</td>
+</tr>
+<tr>
+<td>Buddy and sharing</td>
+<td>Buddy account IDs/usernames, relationships, consent scopes and terms version, grant/withdraw timestamps, requests, session participants, shared set data, access-token hash/expiry and usage</td>
+<td>Connect partners, share only permitted information, and protect live sessions</td>
+</tr>
+<tr>
+<td>Security and operations</td>
+<td>Request IP processed to create a keyed HMAC abuse signal (raw IP is not stored in that signal table), app version and installation UUID where supplied, request route/method/status/duration/request UUID in application logs, rate-limit markers, errors and any diagnostic report fields you submit</td>
+<td>Secure, operate, troubleshoot, and prevent repeated benefit claims. Any additional proxy/hosting IP logs depend on the deployed provider and must be confirmed before publication.</td>
+</tr>
+<tr>
+<td>Signup statistics</td>
+<td>Monthly aggregate count of confirmed accounts only; no method, pending state, account, email, username, IP, installation ID, or per-signup timestamp is stored in the aggregate</td>
+<td>Understand broad registration trends and operate the service</td>
+</tr>
+<tr>
+<td>Choices and compliance events</td>
+<td>Age-eligibility result/check time and accepted Terms/Privacy Notice versions/times; health-processing choice and notice version/change time; global suggestion-data choice; Buddy-consent and data export/deletion audit events</td>
+<td>Enforce your choices and operate privacy controls</td>
+</tr>
+<tr>
+<td>Support report</td>
+<td>Report category/message/details, current screen and app version, OS/device/network/database version and selected recent logs if sent</td>
+<td>Respond to a report and investigate a problem</td>
+</tr>
+<tr>
+<td>Billing/reward status</td>
+<td>Entitlement/provider/product IDs and dates, purchase-token fields in API schemas, mock payment records, rewarded-ad proof/token hash and expiry</td>
+<td>Verify access to paid or rewarded features where those features are active</td>
+</tr>
+</tbody>
+</table>
+<p>No maintained account/profile schema field for height or sex/gender was found.
+The app does not retain a DOB/age field. The code includes APIs for
+Google sign-in and optional Supabase authentication, local email/password
+authentication, PostgreSQL or DynamoDB storage adapters, user-submitted
+diagnostic reports by configured SMTP email, and payment-provider names. A
+configured provider is not proof that a production vendor is active. We do not
+identify a live ad SDK, external AI/LLM service, Stripe SDK, or production
+payment processor in the maintained app dependency manifests. See section 6.</p>
+<h2>4. How workout suggestions use your data</h2>
+<p>The maintained suggestion engine runs in the app’s Python code. It uses your
+exercise history (including recorded loads, reps and effort), current workout,
+equipment and training preferences, and available body-weight/profile values
+to rank exercises or calculate target sets, reps, effort and load. It applies
+deterministic rules, safety bounds, load increments, and—when the required
+consent and eligibility rules are met—locally stored population-model
+statistics. It is not an external generative AI service. We found no OpenAI,
+Anthropic, Gemini, or other hosted LLM client in the maintained app/server
+dependencies or suggestion call path.</p>
+<p>The app can use locally held data without sending it to a third party for
+inference. If you sign in and use sync, the records necessary for cloud sync,
+Buddy features, account-specific recommendation evidence, and model exchange
+are sent to our configured service. If you separately enable global suggestion
+improvement, the app may upload pseudonymous exercise keys and coarse outcome
+data; the current settings copy says that names, account IDs, exact sets, and
+raw workout timestamps are excluded. These fields remain pseudonymous unless
+we establish that re-identification is not reasonably possible.</p>
+<p>Suggestions are general fitness information, not medical advice, diagnosis, or
+treatment. They are non-binding: you may ignore, edit, or override them at any
+time. They do not make a decision with legal or similarly significant effects
+about you.</p>
+<h2>5. Purposes and lawful bases</h2>
+<p>We will use the following bases, subject to a documented assessment and the
+actual feature configuration:</p>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>GDPR basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Create and operate your account, authenticate you, save settings, provide requested sync and Buddy functionality</td>
+<td>Article 6(1)(b), processing necessary to perform the contract or take steps at your request before entering it</td>
+</tr>
+<tr>
+<td>Process body weight and fitness/health metrics for the consent-gated health-processing features</td>
+<td>Article 6(1)(a) for the relevant processing and, where information is health data within Article 9, <strong>explicit consent under Article 9(2)(a)</strong>. Refusing or withdrawing consent disables the affected processing/features.</td>
+</tr>
+<tr>
+<td>Upload optional global suggestion-improvement records</td>
+<td>Article 6(1)(a) consent; obtain separate explicit Article 9(2)(a) consent if the records reveal health data. This is separate from Buddy sharing and diagnostics.</td>
+</tr>
+<tr>
+<td>Send a support report</td>
+<td>Article 6(1)(b) where needed for support you request, or Article 6(1)(f) for proportionate support operations; you submit the report by pressing Send Report. Automatic crash diagnostics are not active in the maintained app.</td>
+</tr>
+<tr>
+<td>Enforce the 18+ eligibility rule</td>
+<td>Proposed Article 6(1)(f) legitimate interest, subject to a documented legitimate-interest assessment. Article 6(1)(c) is used only if a specific legal rule makes a particular record necessary.</td>
+</tr>
+<tr>
+<td>Keep evidence of consent choices</td>
+<td>Article 6(1)(c) insofar as necessary to demonstrate compliance with statutory consent/accountability duties; Article 6(1)(f) may also apply to a proportionate, time-limited evidence record. The applicable basis and retention must be documented.</td>
+</tr>
+<tr>
+<td>Prevent abuse, repeated free-benefit claims, and secure the service</td>
+<td>Proposed Article 6(1)(f), subject to a documented necessity/balancing assessment and applicable Article 9 condition if health data is involved. GDPR Article 17(3)(b) is not a lawful basis.</td>
+</tr>
+<tr>
+<td>Measure broad signup trends using monthly aggregate counts</td>
+<td>Proposed Article 6(1)(f), subject to a documented legitimate-interest assessment. No account-level signup record is created for this reporting purpose; monthly totals below ten are suppressed and larger totals are rounded down to bands of ten (with a 50+ cap).</td>
+</tr>
+<tr>
+<td>Comply with a specific legal obligation</td>
+<td>Article 6(1)(c), limited to the data and period required by that identified obligation</td>
+</tr>
+</tbody>
+</table>
+<p>The legal basis for optional use is not created merely by putting a consent
+toggle in the app. Consent must be informed, specific, freely given, recorded,
+and withdrawable. Consent to health-data processing is not bundled with
+account creation or optional suggestion/diagnostic sharing.</p>
+<h2>6. Recipients and service providers</h2>
+<p>We disclose data only as needed for the purposes above. The codebase supports
+or names these recipients and infrastructure categories:</p>
+<ul>
+<li><strong>[HOSTING_PROVIDER_PLACEHOLDER]</strong>: no production hosting provider is
+identified in the application code. The deployment repository contains
+optional EC2/Terraform and container configuration; verify the actual
+production host, region, logs, and subprocessors before publication.</li>
+<li><strong>PostgreSQL</strong> through <code>psycopg</code>/<code>psycopg_pool</code>, or <strong>Amazon DynamoDB</strong>
+through <code>boto3</code>. The current DynamoDB adapter lacks required privacy deletion
+and consent operations, so the server now refuses to start with it; use
+PostgreSQL until the adapter is completed. The production operator/account
+and processing region must be stated once chosen.</li>
+<li><strong>Google</strong>: Google OAuth when you choose Google sign-in. Google may receive
+the requests needed to authenticate you under Google’s own terms/privacy
+information.</li>
+<li><strong>Supabase</strong>: optional legacy authentication/storage integration when the
+corresponding server backend is configured. Do not list it as active unless
+it is enabled in production.</li>
+<li><strong>SMTP email provider</strong>: confirmation, password-reset, Buddy-consent, or
+diagnostic email when configured. The code’s default SMTP host is
+<code>smtp.gmail.com</code>; confirm the actual provider and recipient/region.</li>
+<li><strong>Support email and server logging</strong>: the app's “Send Report”
+action submits a report to the authenticated API, which queues it for delivery
+to the configured <code>diagnostic_email</code> address through configured SMTP. The
+report contains the authenticated account UUID and submitted report fields.
+The maintained app has no automatic crash-reporting SDK or app-to-Datadog
+diagnostics path. An optional EC2 Compose setup includes a
+Datadog Agent for server/container logs. Confirm routing, recipients, region,
+retention and processor terms; correct the in-app copy before publication.</li>
+<li><strong>Local server monitoring</strong>: the Windows deployment can run Grafana, Loki, and
+Alloy on the server PC. They process operational log files locally; Loki is
+configured for 30-day retention and loopback-only access. The signup
+dashboard uses a PostgreSQL view containing only monthly totals of ten or
+more, rounded down to bands of ten and capped at 50+, not individual signup
+events. Confirm local access controls and
+actual retention before publication.</li>
+<li><strong>Buddies</strong>: the specific partner(s) to whom you grant access to the selected
+data scopes.</li>
+<li><strong>App stores/payment/ad providers</strong>: provider names are represented in API
+schemas/config, but the maintained dependency files do not establish which
+provider is active in a production build. Add only the vendor(s) actually
+used and describe their roles before enabling purchases or ads.</li>
+</ul>
+<p>The maintained suggestion code does not call an external AI/LLM API. Signup
+reporting stores only monthly totals of confirmed account creation, with no
+method or per-account event. Grafana can read only a view that suppresses
+totals below ten, rounds larger totals down to bands of ten, and caps displayed
+values at 50+. The underlying counters contain no account-level identifiers
+or event times.
+We do not describe data as anonymous merely because direct identifiers were
+removed; whether an aggregate is anonymous depends on whether a person could
+reasonably be identified from it and other available information.</p>
+<h2>7. International transfers</h2>
+<p>The actual hosting, database, Google, email, diagnostics, store, payment, and
+ad-provider regions have not all been established by the application code. If
+personal data is transferred outside the European Economic Area, we will
+identify the recipient country and applicable GDPR Chapter V safeguard (such
+as an adequacy decision or Standard Contractual Clauses), and explain how to
+obtain a copy. <strong>Complete this section from production vendor and region
+settings before publication.</strong></p>
+<h2>8. Retention</h2>
+<p>We apply the following code-backed retention facts. Other periods must be
+confirmed from production database and backup operations:</p>
+<ul>
+<li>Active account, profile and workout records: until you delete them or your
+account, subject to [RETENTION_PERIOD_PLACEHOLDER] for backups and records
+that must be retained by law.</li>
+<li>Under-18 rejected registrations: the backend rejects before account
+creation and does not store the submitted DOB. Request logging must continue
+to exclude request bodies. The exact infrastructure-level retention of
+rejected requests must be confirmed with the hosting provider.</li>
+<li>Age eligibility and acceptance audit rows are account-scoped and cascade on
+account deletion. Health/global consent tables
+store current state and a change timestamp; Buddy grants/withdrawals have
+timestamps, and the compliance audit has a 90-day cleanup target. Confirm
+whether immutable consent history is required and implement it if so.</li>
+<li>Keyed IP/installation abuse signals: up to 90 days; current-month Buddy usage
+through the end of that month; keyed signup-trial marker while that trial
+program is offered. These values are pseudonymous, not anonymous.</li>
+<li>Compliance audit records: the server cleanup code targets records older
+than 90 days; verify the job is active and retention is compatible with
+accountability and any legal holds.</li>
+<li>Signup statistics: monthly total counters are retained for up to 12 months
+and then pruned by the worker. Grafana exposes no total below ten, rounds
+other totals down to bands of ten, and caps the display at 50+. No per-signup
+telemetry event is sent to Loki. Because these counters have no account
+link, they cannot be located for an account-specific deletion request; the
+12-month retention limit applies to the live database. Database backups
+containing these counters must follow the documented backup-retention limit
+above; confirm that the deployed backup scheduler does so.</li>
+<li>Recommendation evidence: local data is user-linked; the repository
+documentation states 365-day cloud retention for recommendation evidence.
+Confirm the actual job and downstream model retention before publication.</li>
+<li>Diagnostics, support email, authentication tokens, billing records, and
+backups: [RETENTION_PERIOD_PLACEHOLDER]. Set and publish actual periods.</li>
+</ul>
+<h3>Anti-abuse and benefit eligibility</h3>
+<p>To reduce repeated trial and free Buddy-token claims, the server can compare
+keyed values derived from verified email/provider identity, a random
+installation UUID, and request IP, together with trial-claim and monthly-usage
+state. Raw IP/installation values are not intended to be stored in the
+continuity ledger; keyed hashes remain pseudonymous personal data. Installation
+IDs are app-generated identifiers, not hardware IDs. Risk signals may
+temporarily make a signup trial or ordinary monthly free Buddy allowance
+unavailable. This is a rule-based signal, not proof of fraud; reward-based
+tokens follow separate rules. You may ask [CONTACT_EMAIL] for review. We do not
+use workout suggestions to make decisions with legal or similarly significant
+effects. The controller must assess and disclose separately any effects of
+benefit restrictions under GDPR Article 22 and ensure a meaningful human
+review route.</p>
+<p>After account deletion, the intended operational rule is deletion from active
+account data promptly and permanent deletion from backups within
+[RETENTION_PERIOD_PLACEHOLDER] (for example, 30 days only if the backup system
+actually meets that period). Limited keyed anti-abuse markers and the minimum
+required compliance records may remain as described above. Do not promise a
+30-day period unless it is implemented and verified.</p>
+<h2>9. Sharing choices and consent controls</h2>
+<p>Buddy sharing is separately scoped for each relationship. The available scopes
+can include shared workout sets, viewing suggestions, and reading profile
+metrics. You may decline or revoke access; revocation blocks future access and
+triggers relationship-data cleanup under the applicable data-ownership rules.</p>
+<p>Health-processing consent is versioned and account-scoped. The local record
+stores accepted/refused state, notice version, and a changed timestamp; the
+cloud has corresponding consent state and Buddy consent records include grant
+and withdrawal timestamps. Global suggestion-improvement sharing is optional
+and off by default and can be changed in Settings. Support reports are sent
+only when you press Send Report; automatic crash diagnostics are not active.</p>
+<h2>10. Security and account deletion</h2>
+<p>The code uses scrypt password hashing for local email/password accounts,
+short-lived signed access tokens and rotating refresh-token records, hashed
+one-time verification/reset tokens, authenticated user UUIDs for cloud
+ownership, rate limits, payload limits, and separate keyed HMAC secrets for
+entitlement and abuse identifiers. OAuth installation IDs are validated and
+bound to the login flow. HTTPS/TLS is expected at deployment; encryption at
+rest, key rotation, backups, production access controls, and incident
+procedures depend on deployment configuration and must be verified.</p>
+<p>You can request a machine-readable export through the authenticated app/API
+and request account deletion through the app/API. Cloud export is available at
+<code>/api/privacy/export</code>; deletion is exposed at <code>/api/privacy/account</code>. Deletion
+removes account-owned active records and cleans related data, but the server
+retains the specific keyed entitlement/trial/usage markers described in
+section 8. The export is not a guarantee that every third-party provider or
+local device copy is included; provide the request route below for access
+requests.</p>
+<h2>11. Your rights</h2>
+<p>Subject to GDPR conditions, you may request access, rectification, erasure,
+restriction, portability, or object to processing based on legitimate
+interests. You may withdraw consent at any time for future processing based on
+consent, including health-data processing and global suggestion improvement.
+Withdrawal does not make prior lawful processing
+unlawful. You can exercise rights through in-app controls or by writing to
+[CONTACT_EMAIL]. We may ask for proportionate identity verification. You may
+complain to ANSPDCP, the Romanian data-protection authority, through
+<a href="https://www.dataprotection.ro/?lang=en&amp;page=Plangeri_RGPD">ANSPDCP complaint information</a>.</p>
+<h2>12. Children, changes, and contact</h2>
+<p>The service is intended only for adults aged 18 or older. If we discover an
+account belonging to a minor, we will suspend it and delete the account and
+personal data, subject to a narrow legal retention exception and the deletion
+rules above. Contact [CONTACT_EMAIL] about this policy or any rights request.</p>
+<p>We will update this Policy when processing changes and show the new effective
+date. Material changes to consent-based purposes require a fresh choice where
+GDPR requires it.</p>
+<h2>13. Publication and compliance checks</h2>
+<ol>
+<li>Confirm the deployed release includes migration 039 and all updated clients;
+verify the age gate on each account creation path and confirm no request
+body/DOB appears in proxy, application, or crash logs.</li>
+<li>Confirm actual legal basis and complete the legitimate-interest assessment
+for the age rule and abuse controls; Article 6(1)(c) requires a specific
+legal obligation and cannot be used as a generic compliance label.</li>
+<li>Verify health consent covers all local and cloud processing paths and that
+refusal/withdrawal blocks them; verify consent evidence, export and deletion
+behavior and retention in both SQLite and cloud stores. The local-only 18+
+check is self-attested, not identity verification.</li>
+<li>Confirm production vendors, regions, processor agreements, transfers,
+backups, diagnostic routing, ads, payments, and retention periods.</li>
+<li>Validate the pseudonymous suggestion payload and withdrawal effect on
+queued data and model-training records.</li>
+<li>Verify the report email recipient, SMTP provider, server-log routing and
+retention against the deployed configuration.</li>
+</ol>
+<h2>Legal and authority references</h2>
+<ul>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/">GDPR, Regulation (EU) 2016/679</a></li>
+<li><a href="https://legislatie.just.ro/Public/DetaliiDocument/203151">Romanian Law no. 190/2018</a></li>
+<li><a href="https://www.dataprotection.ro/?lang=en&amp;page=Plangeri_RGPD">ANSPDCP complaints</a></li>
+</ul>
+</main>
+</html>

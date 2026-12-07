@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ro">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politica de confidențialitate | GymCompanions</title>
+<link rel="stylesheet" href="../../style.css">
+<header>
+<a href="../../">GymCompanions</a>
+<a href="../../releases/" lang="en">Release notes</a>
+<a lang="en" hreflang="en" href="../../en/privacy/">English</a> <a lang="ro" hreflang="ro" href="../../ro/privacy/">Română</a> <a lang="hu" hreflang="hu" href="../../hu/privacy/">Magyar</a>
+</header>
+<main><p><strong>Versiune preliminară</strong></p><h1>Politica de confidențialitate [APP_NAME]</h1>
+<p><strong>Proiect pentru publicare numai după verificarea operațională și juridică.</strong>
+Textul conține placeholders și trebuie corelat cu versiunea
+serverului instalată, furnizorii, retenția și datele Operatorului.</p>
+<p><strong>Data intrării în vigoare:</strong> [EFFECTIVE_DATE]<br />
+<strong>Operator:</strong> [LEGAL_ENTITY_NAME], [REG_NO_CUI] / [TRADE_REGISTER_NO],
+[REGISTERED_ADDRESS]<br />
+<strong>Contact:</strong> [CONTACT_EMAIL]</p>
+<h2>1. Cine suntem și cui i se aplică politica</h2>
+<p>[LEGAL_ENTITY_NAME] („Operatorul”, „noi”) furnizează [APP_NAME], o aplicație
+pentru înregistrarea și planificarea antrenamentelor și pentru sugestii de
+antrenament. Politica se aplică aplicației, conturilor, serviciilor de
+sincronizare în cloud și canalelor de asistență operate de noi. Explică modul
+în care prelucrăm datele cu caracter personal în temeiul Regulamentului (UE)
+2016/679 („GDPR”), Legii române nr. 190/2018 și al celorlalte norme aplicabile.</p>
+<h2>2. Restricția de vârstă și verificarea vârstei</h2>
+<p>[APP_NAME] este destinat exclusiv persoanelor care au împlinit <strong>18 ani</strong>.
+Aceasta este o condiție de eligibilitate stabilită de noi pentru produs. Nu
+înseamnă că Legea nr. 190/2018 obligă toate serviciile online să excludă orice
+persoană sub 18 ani: regula română care pune în aplicare articolul 8 GDPR
+privește consimțământul copilului pentru serviciile societății informaționale
+și stabilește pragul relevant la 16 ani.</p>
+<p>Selectarea datei nașterii este ultimul pas al onboardingului, înainte de
+conectare. Pentru crearea conturilor prin e-mail sau Google, aplicația transmite
+data serverului, care verifică pragul 18+. Serverul nu salvează data nașterii;
+păstrează doar rezultatul eligibil și momentul verificării. După conectare,
+aplicația solicită o singură dată acceptarea Termenilor și confirmarea luării la
+cunoștință a Politicii și păstrează versiunile și momentele aferente. Nu solicităm acte de identitate. Înregistrările
+respinse ca sub 18 ani sau cu dată invalidă nu creează cont, iar DOB nu este
+scrisă în baza de date a conturilor. Nu folosim data pentru profilare,
+publicitate sau sugestii. Conectarea Google solicită data nașterii pentru
+conturile noi sau conturile fără verificare de vârstă înregistrată; utilizatorii
+verificați care revin nu o retransmit. Dacă se schimbă versiunea Termenilor sau
+a Politicii, utilizatorul trebuie să accepte noua versiune după conectare,
+înainte de accesul la datele protejate ale contului.</p>
+<p>Pentru un profil folosit doar local/offline, aplicația verifică data pe
+dispozitiv și păstrează local numai rezultatul eligibilității și momentul
+verificării. Acceptarea documentelor se înregistrează separat după conectare.
+Verificarea se bazează pe data și
+confirmarea utilizatorului; nu este o verificare independentă a identității
+sau a unui document.</p>
+<p>Puteți alege <strong>Continuă ca invitat</strong> înainte de a crea sau accesa un cont cloud.
+Aplicația creează un identificator local aleatoriu și păstrează în baza de date
+de pe dispozitiv antrenamentele, setările, rezultatul verificării vârstei,
+acceptarea Termenilor/Politicii și alegerea privind prelucrarea datelor de
+sănătate. Profilul și istoricul invitatului nu sunt trimise API-ului nostru și
+nu sunt incluse în sincronizarea cloud, funcțiile Buddy, statisticile de
+înregistrare sau partajarea globală opțională a sugestiilor. Profilul este
+disponibil doar pe acel dispozitiv și nu este salvat pe serverele noastre.
+Dacă ulterior vă conectați sau creați un cont, datele invitatului nu sunt
+atașate ori încărcate automat. Puteți continua ca invitat sau exporta/șterge
+datele din Setări. Ștergerea profilului elimină înregistrările locale asociate;
+dezinstalarea aplicației sau pierderea/resetarea dispozitivului poate face
+datele locale indisponibile. Setările de backup ale sistemului de operare se
+pot aplica separat și nu sunt controlate de sincronizarea serverului nostru.
+Identificatorul local aleatoriu este pseudonim, nu dovedește anonimizarea
+datelor.</p>
+<p>Pentru verificarea eligibilității, temeiul propus este articolul 6 alineatul
+(1) litera (f) GDPR: interesul nostru legitim de a aplica limita de vârstă și
+de a gestiona siguranța exercițiilor. Înainte de lansare vom documenta
+necesitatea și echilibrul dintre acest interes și drepturile dumneavoastră.
+Articolul 6 alineatul (1) litera (c) se aplică doar dacă o obligație legală
+specifică impune prelucrarea respectivă; nu afirmăm că Legea nr. 190/2018
+impune această limită de produs de 18 ani. Păstrăm evenimentul de eligibilitate
+cât timp există contul; evidența se șterge odată cu acesta. Confirmați dacă
+această perioadă este adecvată și documentați orice excepție legală înainte de
+publicare.</p>
+<p>După conectare, dacă alegeți Da, istoricul antrenamentelor invitatului este mutat în contul afișat pentru sincronizare. Dacă alegeți Nu, istoricul rămâne pe dispozitiv.</p>
+<h2>3. Datele prelucrate</h2>
+<p>Categoriile de mai jos sunt susținute de câmpurile, schemele sau serviciile
+identificate în repository. Colectarea efectivă depinde de funcția folosită,
+de autentificare și de activarea sincronizării.</p>
+<table>
+<thead>
+<tr>
+<th>Categorie</th>
+<th>Exemple identificate în aplicație/server</th>
+<th>Scop</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cont și autentificare</td>
+<td>E-mail, nume de utilizator/nume afișat, UUID-ul imuabil al contului, hash-ul parolei, hash-uri și termene pentru tokenuri de confirmare/resetare, identificator Google/furnizor sau subiect pseudonimizat și starea e-mailului verificat, stare de autentificare</td>
+<td>Crearea contului, conectare, recuperare, autorizare, sincronizare și prevenirea abuzului</td>
+</tr>
+<tr>
+<td>Eligibilitate după vârstă</td>
+<td>Data nașterii este transmisă pentru conturi noi și conturi fără verificare înregistrată, verificată temporar și nu este salvată; se păstrează rezultatul și momentele/versiunile acceptărilor</td>
+<td>Aplicarea limitei și evidența acceptărilor</td>
+</tr>
+<tr>
+<td>Antrenamente și condiție fizică</td>
+<td>ID-uri/denumiri de exerciții, identificatori și nume de sesiuni/planuri, date/ore, numărul setului, greutate/încărcare, repetări, finalizare, RPE/efort, pauze/recuperare, exerciții personalizate, echipament, profil/preferințe de antrenament, greutatea corporală și data actualizării</td>
+<td>Păstrarea istoricului, sincronizare la cerere și calcularea sugestiilor</td>
+</tr>
+<tr>
+<td>Sugestii și date de învățare</td>
+<td>Încărcări, repetări și efort sugerate/reale, rezultate acceptate/modificate, versiunea algoritmului, contextul exercițiului/încărcării, metadate de calibrare; chei pseudonime de exerciții și rezultate generale dacă este activată separat îmbunătățirea globală</td>
+<td>Sugestii individuale, evaluarea rezultatelor și, cu consimțământ opțional separat, îmbunătățirea modelelor generale</td>
+</tr>
+<tr>
+<td>Parteneri și partajare</td>
+<td>ID-uri/nume de utilizator ale partenerilor, relații, domenii de consimțământ și versiunea termenilor, momente de acord/retragere, cereri, participanți la sesiuni, seturi partajate, hash/expirare și utilizare tokenuri</td>
+<td>Conectarea partenerilor, partajarea limitată și protejarea sesiunilor live</td>
+</tr>
+<tr>
+<td>Securitate și operare</td>
+<td>IP-ul cererii, prelucrat pentru generarea unui indicator anti-abuz HMAC cu cheie (adresa IP brută nu este salvată în tabelul acestor indicatori), versiunea aplicației și UUID-ul de instalare dacă este furnizat, ruta/metoda/starea/durata/ID-ul cererii în logurile aplicației, limitarea traficului, erori și câmpurile rapoartelor de diagnostic trimise de dumneavoastră</td>
+<td>Securitate, operare, depanare și prevenirea revendicărilor repetate de beneficii. Orice loguri IP suplimentare la nivel de proxy/hosting depind de furnizorul implementat și trebuie confirmate înainte de publicare.</td>
+</tr>
+<tr>
+<td>Statistici de înregistrare</td>
+<td>Număr lunar agregat doar al conturilor confirmate; agregatul nu păstrează metoda, starea în așteptare, contul, e-mailul, numele de utilizator, IP-ul, ID-ul instalării sau momentul fiecărei înregistrări</td>
+<td>Înțelegerea tendințelor generale de înregistrare și operarea serviciului</td>
+</tr>
+<tr>
+<td>Alegeri și evidențe</td>
+<td>Rezultatul eligibilității și momentul verificării vârstei, versiunile/momentele acceptării Termenilor și luării la cunoștință a Politicii, alegerea privind datele de sănătate, alegerea pentru îmbunătățirea sugestiilor, consimțăminte Buddy și audit de export/ștergere</td>
+<td>Aplicarea alegerilor și funcționarea controalelor de confidențialitate</td>
+</tr>
+<tr>
+<td>Raport de asistență</td>
+<td>Categoria și mesajul, detalii, ecranul și versiunea aplicației, versiuni OS/dispozitiv/rețea/bază de date și loguri recente selectate, dacă sunt trimise</td>
+<td>Răspuns la raport și investigarea problemei</td>
+</tr>
+<tr>
+<td>Facturare/recompense</td>
+<td>Drepturi de acces, furnizor/produse și date, câmpuri de token de achiziție în schemele API, înregistrări de plată simulate, dovadă de recompensă/hash și expirare token</td>
+<td>Verificarea accesului la funcții plătite sau recompensate, dacă sunt active</td>
+</tr>
+</tbody>
+</table>
+<p>Nu am găsit câmpuri pentru înălțime sau sex/gen în schemele de cont/profil ale
+aplicației întreținute.
+Data nașterii este introdusă temporar în formular, dar nu este păstrată în
+profilul sau baza de date a contului. Codul include autentificare locală
+e-mail/parolă, Google și opțional Supabase, adaptor de
+stocare PostgreSQL, rapoarte de diagnostic prin e-mail SMTP
+configurat și denumiri de furnizori de plată. Existența unui furnizor în cod
+nu dovedește că acesta este activ în producție. Manifestele aplicației
+întreținute nu indică un SDK publicitar live, un serviciu AI/LLM extern, un SDK
+Stripe sau un procesator de plăți activ. Consultați secțiunea 6.</p>
+<h2>4. Cum folosim datele pentru sugestii</h2>
+<p>Motorul de sugestii întreținut rulează în codul Python al aplicației. Folosește
+istoricul exercițiilor (inclusiv încărcările, repetările și efortul înregistrat),
+sesiunea curentă, echipamentul și preferințele de antrenament și valorile
+disponibile despre greutate/profil pentru a ordona exerciții sau a calcula
+seturi, repetări, efort și încărcare. Aplică reguli deterministe, limite de
+siguranță, incrementări de greutate și, doar când sunt îndeplinite cerințele
+de consimțământ și eligibilitate, statistici agregate ale modelelor păstrate
+local. Nu este un serviciu generativ AI extern. Nu am identificat un client
+OpenAI, Anthropic, Gemini sau alt client LLM găzduit în dependențele
+aplicației/serverului întreținute ori în traseul motorului de sugestii.</p>
+<p>Datele locale pot fi folosite pe dispozitiv fără transmitere către un terț
+pentru inferență. Dacă vă autentificați și utilizați sincronizarea, datele
+necesare sincronizării, funcțiilor Buddy, dovezilor individuale de
+recomandare și schimbului de modele sunt trimise serviciului configurat.
+Dacă activați separat îmbunătățirea globală a sugestiilor, se pot încărca chei
+pseudonime de exerciții și rezultate generale; textul actual din setări
+precizează că numele, ID-urile conturilor, seturile exacte și orele brute ale
+antrenamentelor sunt excluse. Aceste date rămân pseudonime dacă nu se
+demonstrează că reidentificarea nu este rezonabil posibilă.</p>
+<p>Sugestiile sunt informații generale despre fitness, nu sfaturi, diagnostice sau
+tratamente medicale. Nu sunt obligatorii: le puteți ignora, modifica sau
+suprascrie oricând. Nu produc decizii cu efect juridic sau efect similar
+semnificativ asupra dumneavoastră.</p>
+<h2>5. Scopuri și temeiuri juridice</h2>
+<p>Temeiurile de mai jos trebuie documentate și confirmate în configurația reală:</p>
+<table>
+<thead>
+<tr>
+<th>Scop</th>
+<th>Temei GDPR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crearea și operarea contului, autentificare, salvarea setărilor, sincronizare și funcții Buddy solicitate</td>
+<td>Articolul 6 alineatul (1) litera (b), necesitatea pentru contract sau demersuri la cererea persoanei înainte de contract</td>
+</tr>
+<tr>
+<td>Prelucrarea greutății corporale și a indicatorilor de fitness/sănătate pentru funcțiile condiționate de consimțământ</td>
+<td>Articolul 6 alineatul (1) litera (a) și, dacă datele sunt date privind sănătatea în sensul articolului 9, <strong>consimțământ explicit conform articolului 9 alineatul (2) litera (a)</strong>. Refuzul/retragerea dezactivează prelucrarea/funcțiile afectate.</td>
+</tr>
+<tr>
+<td>Încărcarea opțională pentru îmbunătățirea globală a sugestiilor</td>
+<td>Consimțământ conform articolului 6 alineatul (1) litera (a); consimțământ explicit conform articolului 9 alineatul (2) litera (a), dacă se dezvăluie date privind sănătatea. Separat de partajarea Buddy.</td>
+</tr>
+<tr>
+<td>Trimiterea unui raport de asistență</td>
+<td>Articolul 6 alineatul (1) litera (b), când este necesar pentru asistența solicitată, sau articolul 6 alineatul (1) litera (f) pentru operațiuni proporționale de asistență; raportul este trimis numai la apăsarea butonului. Diagnosticarea automată a blocărilor nu este activă în aplicația întreținută.</td>
+</tr>
+<tr>
+<td>Aplicarea limitei de eligibilitate de 18 ani</td>
+<td>Articolul 6 alineatul (1) litera (f), interes legitim propus, sub rezerva unei evaluări documentate. Litera (c) se aplică doar când o obligație legală specifică impune evidența respectivă.</td>
+</tr>
+<tr>
+<td>Evidența alegerilor de consimțământ</td>
+<td>Articolul 6 alineatul (1) litera (c), în măsura necesară dovedirii respectării obligațiilor legale de responsabilitate/consimțământ; articolul 6 alineatul (1) litera (f) poate constitui și temei pentru o evidență proporțională și limitată în timp. Temeiul și durata trebuie documentate.</td>
+</tr>
+<tr>
+<td>Prevenirea abuzului și revendicărilor repetate de beneficii; securizarea serviciului</td>
+<td>Articolul 6 alineatul (1) litera (f), propus și supus unei evaluări de necesitate/echilibru și condiției aplicabile din articolul 9, dacă sunt implicate date de sănătate. Articolul 17 alineatul (3) litera (b) nu este temei juridic.</td>
+</tr>
+<tr>
+<td>Măsurarea tendințelor generale prin numărători lunare agregate</td>
+<td>Articolul 6 alineatul (1) litera (f), propus și supus unei evaluări documentate a interesului legitim. Nu se creează evidențe individuale pentru acest raport; totalurile lunare sub zece sunt ascunse, iar celelalte sunt rotunjite în jos la multipli de zece și plafonate la 50+.</td>
+</tr>
+<tr>
+<td>Respectarea unei obligații legale concrete</td>
+<td>Articolul 6 alineatul (1) litera (c), limitat la datele și perioada impuse de obligația identificată</td>
+</tr>
+</tbody>
+</table>
+<p>O setare de consimțământ nu este suficientă singură pentru a face prelucrarea
+legală. Consimțământul trebuie să fie informat, specific, liber exprimat,
+înregistrat și retractabil. Consimțământul pentru date de sănătate nu este
+combinat cu înregistrarea contului sau cu partajarea opțională a sugestiilor ori
+diagnosticelor.</p>
+<h2>6. Destinatari și furnizori</h2>
+<p>Datele sunt divulgate numai în măsura necesară scopurilor descrise:</p>
+<ul>
+<li><strong>[HOSTING_PROVIDER_PLACEHOLDER]</strong>: codul aplicației nu identifică furnizorul
+de hosting de producție. Repository-ul de deployment conține configurări
+opționale EC2/Terraform și containere; verificați gazda, regiunea, logurile și
+subcontractanții utilizați efectiv.</li>
+<li><strong>PostgreSQL</strong> prin <code>psycopg</code>/<code>psycopg_pool</code>. Adaptorului DynamoDB îi lipsesc
+operațiile necesare de ștergere și gestionare a consimțământului, astfel că
+serverul refuză acum pornirea cu această configurare; folosiți PostgreSQL
+până la completarea adaptorului. Operatorul și regiunea efective trebuie
+precizate.</li>
+<li><strong>Google</strong>: pentru conectarea Google OAuth aleasă de utilizator.</li>
+<li><strong>Supabase</strong>: integrare opțională/legacy pentru autentificare sau stocare,
+numai dacă backend-ul respectiv este configurat în producție.</li>
+<li><strong>Furnizor de e-mail SMTP</strong>: confirmări, resetări, cereri Buddy sau
+diagnostice, dacă este configurat. Gazda SMTP implicită din cod este
+<code>smtp.gmail.com</code>; confirmați furnizorul și regiunea reale.</li>
+<li><strong>E-mail de asistență și jurnale server</strong>: acțiunea „Send Report”
+trimite raportul către API-ul autentificat, care îl pune în coadă pentru
+transmitere la adresa configurată <code>diagnostic_email</code> prin SMTP. Raportul
+include UUID-ul contului autentificat și câmpurile trimise. Aplicația
+întreținută nu are SDK de raportare automată a blocărilor sau
+traseu de diagnosticare din aplicație către Datadog. Configurația EC2
+opțională include un agent Datadog pentru logurile server/containerului.
+Confirmați rutarea, destinatarii, regiunea, retenția și contractele; corectați
+textul din aplicație înainte de publicare.</li>
+<li><strong>Monitorizare locală a serverului</strong>: deploymentul Windows poate rula
+Grafana, Loki și Alloy pe PC-ul serverului. Acestea procesează local fișierele
+operaționale; Loki este configurat cu retenție de 30 de zile și acces doar
+prin loopback. Panoul de înregistrări folosește o vizualizare PostgreSQL cu
+totaluri lunare de cel puțin zece, rotunjite în jos la multipli de zece și
+plafonate la 50+, nu evenimente individuale.
+Confirmați controlul accesului local și retenția efectivă înainte de publicare.</li>
+<li><strong>Partenerii Buddy</strong>: partenerii specifici cărora le acordați acces la
+domeniile de date alese.</li>
+<li><strong>Magazine de aplicații/furnizori de plăți/publicitate</strong>: numele furnizorilor
+apar în scheme/configurare, dar dependențele întreținute nu dovedesc ce
+furnizor este activ în producție. Adăugați doar furnizorul folosit efectiv și
+descrieți rolul înainte de activarea plăților sau reclamelor.</li>
+</ul>
+<p>Codul întreținut al sugestiilor nu apelează un API AI/LLM extern. Nu numim
+„anonime” datele care sunt pseudonimizate sau pot fi legate de un utilizator.
+Raportarea păstrează numai totaluri lunare ale conturilor confirmate, fără
+metodă sau evenimente individuale. Grafana poate citi doar o vizualizare care
+ascunde totalurile sub zece, rotunjește în jos la multipli de zece și plafonează
+afișarea la 50+. Numărătorile de bază nu conțin identificatori de cont sau
+momente individuale ale evenimentelor. Nu numim
+automat „anonime” datele doar pentru că au fost eliminate identificatoarele
+directe; anonimatul depinde de posibilitatea rezonabilă de identificare prin
+corelarea cu alte informații disponibile.</p>
+<h2>7. Transferuri internaționale</h2>
+<p>Codul aplicației nu stabilește toate regiunile furnizorilor de hosting, baze de
+date, Google, e-mail, diagnosticare, magazine, plăți sau publicitate. Dacă datele
+sunt transferate în afara SEE, vom identifica țara destinatarului și garanția
+aplicabilă din capitolul V GDPR (de exemplu, o decizie de adecvare sau clauze
+contractuale standard) și modul de obținere a unei copii. <strong>Completați această
+secțiune din setările și contractele furnizorilor de producție înainte de
+publicare.</strong></p>
+<h2>8. Păstrarea datelor</h2>
+<p>Faptele de retenție susținute de cod sunt prezentate mai jos; celelalte termene
+trebuie confirmate în operațiunile reale ale bazei de date și backup-urilor:</p>
+<ul>
+<li>Contul activ, profilul și antrenamentele: până la ștergerea datelor sau a
+contului, sub rezerva [RETENTION_PERIOD_PLACEHOLDER] pentru backupuri și
+documente ce trebuie păstrate prin lege.</li>
+<li>Înregistrări respinse pentru vârstă sub 18 ani: backendul refuză crearea
+contului și nu salvează DOB. Logarea cererilor trebuie să excludă în
+continuare corpurile cererilor. Confirmați retenția la nivel de hosting.</li>
+<li>Evidențele de eligibilitate și acceptare sunt asociate contului și șterse
+în cascadă la ștergerea acestuia. Tabelele de
+consimțământ pentru sănătate/global păstrează starea curentă și momentul
+modificării; acordurile/retragerile Buddy au momente dedicate, iar auditul de
+conformitate are o țintă de curățare de 90 de zile. Confirmați dacă este
+necesar un istoric imuabil al consimțămintelor și implementați-l dacă da.</li>
+<li>Semnale HMAC pentru IP/instalare: cel mult 90 de zile; utilizarea Buddy din
+luna curentă până la sfârșitul lunii; markerul pentru perioada de probă cât
+timp programul de probă este oferit. Sunt date pseudonime, nu anonime.</li>
+<li>Codul de curățare a auditului de conformitate vizează înregistrările mai
+vechi de 90 de zile; verificați că sarcina rulează și că termenul este
+compatibil cu responsabilitatea și eventuale suspendări legale.</li>
+<li>Statisticile de înregistrare: totalurile lunare agregate se păstrează cel
+mult 12 luni, apoi sunt șterse de worker. Grafana ascunde totalurile sub zece,
+rotunjește în jos la multipli de zece și plafonează afișarea la 50+. Nu se
+trimit evenimente individuale de înregistrare în Loki. Deoarece totalurile nu
+sunt asociate conturilor, nu pot fi identificate pentru ștergerea unui cont
+individual; retenția de 12 luni se aplică bazei active. Backupurile bazei
+care conțin aceste totaluri trebuie să respecte termenul documentat de
+retenție a backupurilor de mai sus; confirmați că programatorul de backup
+implementat îl respectă.</li>
+<li>Dovezi de recomandare: documentația repository-ului indică retenție în cloud
+de 365 de zile. Confirmați jobul real și retenția modelelor derivate.</li>
+<li>Diagnosticare, suport, tokenuri, facturare și backupuri:
+[RETENTION_PERIOD_PLACEHOLDER]. Stabiliți și publicați perioadele efective.</li>
+</ul>
+<h3>Prevenirea abuzului și eligibilitatea pentru beneficii</h3>
+<p>Pentru a limita revendicările repetate de perioade de probă și tokenuri Buddy
+gratuite, serverul poate compara valori criptografice derivate din e-mailul/
+identitatea de furnizor verificată, un UUID aleatoriu al instalării și IP-ul
+cererii, împreună cu starea revendicărilor de probă și utilizarea lunară.
+Valorile brute IP/instalare nu sunt destinate păstrării în registrul de
+continuitate; hash-urile rămân date personale pseudonime. ID-ul instalării este
+generat de aplicație și nu este un ID hardware. Semnalele de risc pot face
+temporar indisponibile proba de înregistrare sau alocația lunară gratuită
+Buddy. Acesta este un indicator bazat pe reguli, nu dovada unei fraude;
+tokenurile obținute prin recompense au reguli separate. Puteți solicita o
+verificare la [CONTACT_EMAIL]. Sugestiile de antrenament nu sunt folosite
+pentru decizii cu efect juridic sau similar semnificativ. Operatorul trebuie
+să evalueze și să descrie separat efectele restricțiilor de beneficii conform
+articolului 22 GDPR și să asigure o cale reală de analiză umană.</p>
+<p>După ștergerea contului, regula intenționată este ștergerea promptă din datele
+active și ștergerea permanentă din backupuri în termen de
+[RETENTION_PERIOD_PLACEHOLDER] (de exemplu 30 de zile numai dacă sistemul de
+backup respectă efectiv acel termen). Pot rămâne markerii HMAC limitați pentru
+prevenirea abuzului și evidențele minime de conformitate descrise mai sus. Nu
+promitem un termen de 30 de zile fără implementare și verificare.</p>
+<h2>9. Opțiuni de partajare și consimțământ</h2>
+<p>Partajarea Buddy este definită separat pentru fiecare relație. Domeniile pot
+include seturi comune, vizualizarea sugestiilor și citirea indicatorilor din
+profil. Puteți refuza sau retrage accesul; retragerea oprește accesul viitor și
+declanșează curățarea datelor relației conform regulilor aplicabile.</p>
+<p>Consimțământul pentru prelucrarea datelor de sănătate este versionat și legat
+de cont. Înregistrarea locală păstrează starea acceptat/refuzat, versiunea
+notificării și momentul modificării; cloudul are o stare corespunzătoare, iar
+consimțămintele Buddy includ momentele acordării și retragerii. Partajarea
+globală pentru îmbunătățirea sugestiilor este opțională și dezactivată implicit.
+Rapoartele de asistență sunt trimise numai la apăsarea butonului; diagnosticarea
+automată a blocărilor nu este activă în aplicația întreținută.</p>
+<h2>10. Securitate și ștergerea contului</h2>
+<p>Codul folosește hash-uri de parolă scrypt pentru conturile locale,
+tokenuri de acces semnate cu durată scurtă și tokenuri de reîmprospătare
+rotative, tokenuri unice de confirmare/resetare păstrate ca hash, UUID-uri
+autentificate pentru proprietatea datelor cloud, limitarea cererilor și a
+dimensiunii payload-ului și secrete HMAC separate pentru identificatori de
+beneficii și anti-abuz. ID-urile de instalare OAuth sunt validate și asociate
+fluxului de conectare. Se așteaptă TLS/HTTPS în deployment; criptarea la
+păstrare, rotația cheilor, backupurile, accesul de producție și gestionarea
+incidentelor depind de configurare și trebuie verificate.</p>
+<p>Puteți solicita exportul într-un format prelucrabil automat prin API-ul
+autentificat și ștergerea contului prin aplicație/API. Exportul cloud este
+disponibil la <code>/api/privacy/export</code>, iar ștergerea la <code>/api/privacy/account</code>.
+Ștergerea înlătură datele active asociate contului și curăță datele conexe,
+însă serverul păstrează markerii HMAC limitați descriși la secțiunea 8.
+Exportul nu garantează includerea fiecărei copii locale sau a tuturor datelor
+furnizorilor terți; pentru solicitări de acces contactați adresa de mai jos.</p>
+<h2>11. Drepturile dumneavoastră</h2>
+<p>În condițiile GDPR, puteți solicita accesul, rectificarea, ștergerea,
+restricționarea sau portabilitatea datelor și vă puteți opune prelucrării
+întemeiate pe interes legitim. Puteți retrage oricând consimțământul pentru
+prelucrări viitoare bazate pe consimțământ, inclusiv prelucrarea datelor de
+sănătate și îmbunătățirea globală a sugestiilor.
+Retragerea nu afectează legalitatea prelucrării anterioare. Folosiți setările
+din aplicație sau scrieți la [CONTACT_EMAIL]. Putem solicita o verificare
+proporțională a identității. Puteți depune o plângere la ANSPDCP prin
+<a href="https://www.dataprotection.ro/?lang=ro&amp;page=Plangeri_RGPD">informațiile oficiale despre plângeri</a>.</p>
+<h2>12. Minori, modificări și contact</h2>
+<p>Serviciul este destinat exclusiv adulților de cel puțin 18 ani. Dacă
+constatăm că un cont aparține unui minor, îl suspendăm și ștergem contul și
+datele cu caracter personal, sub rezerva unei excepții legale limitate și a
+regulilor de păstrare de mai sus. Pentru întrebări sau solicitări, contactați
+[CONTACT_EMAIL].</p>
+<p>Vom actualiza politica atunci când se modifică prelucrarea și vom actualiza
+data intrării în vigoare. Schimbările importante ale scopurilor bazate pe
+consimțământ vor necesita o alegere nouă atunci când GDPR o impune.</p>
+<h2>13. Verificări înainte de publicare</h2>
+<ol>
+<li>Confirmați că versiunea instalată include migrarea 039 și clienții
+actualizați; verificați fiecare cale de creare cont și absența DOB/payload-
+urilor din logurile proxy, aplicație și diagnosticare.</li>
+<li>Confirmați temeiurile juridice și documentați evaluarea interesului legitim
+pentru limita de vârstă și controalele anti-abuz. Articolul 6 alineatul (1)
+litera (c) cere o obligație legală concretă; nu este o etichetă generică de
+conformitate.</li>
+<li>Verificați consimțământul pentru sănătate în toate căile locale și cloud,
+blocarea la refuz/retragere, evidențele, exportul, ștergerea și retenția în
+SQLite și cloud.</li>
+<li>Confirmați furnizorii/regiunile reale, acordurile, transferurile,
+backupurile, rutarea diagnosticelor, reclamele, plățile și retenția.</li>
+<li>Verificați payload-ul pseudonim al sugestiilor și efectul retragerii asupra
+datelor aflate în coadă și a înregistrărilor folosite la modele.</li>
+<li>Verificați destinatarul rapoartelor, furnizorul SMTP, rutarea logurilor și
+retenția conform configurației efective.</li>
+</ol>
+<h2>Referințe juridice și autorități</h2>
+<ul>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/">GDPR, Regulamentul (UE) 2016/679</a></li>
+<li><a href="https://legislatie.just.ro/Public/DetaliiDocument/203151">Legea nr. 190/2018</a></li>
+<li><a href="https://www.dataprotection.ro/?lang=ro&amp;page=Plangeri_RGPD">Plângeri ANSPDCP</a></li>
+</ul>
+</main>
+</html>
